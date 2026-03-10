@@ -1,0 +1,14 @@
+Sales Summary
+----------------------------
+ Total Sales: $171,517.08
+
+ Details:
+  stores\sales: $88.88
+  stores\201\sales: $501.22
+  stores\201\salestotals: $1,501.22
+  stores\202\sales: $1,234.22
+  stores\202\salestotals: $101.22
+  stores\203\sales: $99.00
+  stores\203\salestotals: $154,401.22
+  stores\204\sales: $88.88
+  stores\204\salestotals: $13,501.22
